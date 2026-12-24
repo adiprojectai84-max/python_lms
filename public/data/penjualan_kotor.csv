@@ -1,0 +1,64 @@
+id,tanggal,kota,kategori,jumlah,harga,usia
+4,2025-01-02,Medan,Buku,1,Rp 64.000,26.0
+14,2025-01-09,SURABAYA,Elektronik,4,Rp 782.000,55.0
+53,2025-02-13,Medan,Makanan,2,Rp 71.000,22.0
+54,2025-02-15,Medan,Makanan,4,Rp 93.000,
+61,2025-02-20,Jakarta,Makanan,3,Rp 40.000,38.0
+71,2025-03-01,Surabaya,Fashion,1,Rp 141.000,35.0
+98,2025-03-11,Bandung,Buku,3,Rp 114.000,
+100,2025-03-12,MEDAN,Makanan,1,Rp 144.000,21.0
+133,2025-03-25,Makassar,Buku,1,Rp 43.000,39.0
+188,2025-05-04,,Makanan,2,Rp 111.000,28.0
+194,2025-05-08,Makassar,Makanan,4,Rp 66.000,42.0
+205,2025-05-16,Surabaya,Makanan,2,Rp 66.000,33.0
+210,2025-05-21,Medan,Buku,3,Rp 81.000,28.0
+223,2025-06-02,MEDAN,Elektronik,1,Rp 432.000,24.0
+236,2025-06-11,Jakarta,Fashion,2,Rp 343.000,31.0
+244,2025-06-14,Jakarta,Elektronik,1,Rp 585.000,
+262,2025-06-26,,Makanan,3,Rp 76.000,23.0
+273,2025-07-05,makassar,Makanan,1,Rp 48.000,230.0
+278,2025-07-06,Jakarta,Elektronik,1,Rp 685.000,31.0
+279,2025-07-06,Jakarta,Buku,1,Rp 103.000,21.0
+282,2025-07-09,Jakarta,Elektronik,3,Rp 819.000,33.0
+285,2025-07-11,Surabaya,Fashion,1,Rp 261.000,26.0
+292,2025-07-15, Jakarta ,Buku,3,Rp 103.000,19.0
+306,2025-07-23,Surabaya,Fashion,3,Rp 139.000,41.0
+307,2025-07-23, Makassar ,Elektronik,2,Rp 628.000,26.0
+309,tidak diketahui,Jakarta,Buku,1,Rp 107.000,40.0
+317,2025-08-03,Jakarta,Fashion,1,Rp 245.000,48.0
+328,2025-08-08,Bandung,Elektronik,2,Rp 1.483.000,47.0
+338,2025-08-14,Bandung,Elektronik,1,Rp 1.666.000,
+345,2025-08-20,Surabaya,Fashion,1,Rp 127.000,21.0
+355,2025-09-01,Surabaya,Elektronik,1,Rp 1.128.000,3.0
+359,2025-09-03,Jakarta,Makanan,2,Rp 89.000,28.0
+370,2025-09-10,Surabaya,Elektronik,1,Rp 1.370.000,41.0
+389,2025-09-20,Jakarta,Elektronik,3,Rp 1.237.000,36.0
+398,2025-09-27,Bandung,Elektronik,1,Rp 705.000,33.0
+405,2025-10-03,Jakarta,Buku,1,Rp 61.000,36.0
+423,2025-10-14,Jakarta,Makanan,1,Rp 84.000,17.0
+431,tidak diketahui,surabaya,Elektronik,2,Rp 492.000,25.0
+440,2025-10-23,Jakarta,Fashion,2,Rp 170.000,37.0
+442,2025-10-24,Medan,Elektronik,2,Rp 1.398.000,34.0
+455,2025-11-02,Medan,Fashion,1,Rp 103.000,
+471,2025-11-08,Surabaya,Elektronik,1,Rp 721.000,27.0
+494,2025-11-18,,Fashion,1,Rp 233.000,36.0
+497,2025-11-21,BANDUNG,Makanan,1,Rp 59.000,25.0
+500,2025-11-22,Bandung,Elektronik,1,Rp 966.000,29.0
+501,2025-11-23,Jakarta,Fashion,1,Rp 199.000,34.0
+515,2025-11-27,Bandung,Buku,1,Rp 148.000,20.0
+539,2025-12-07,JAKARTA,Elektronik,4,Rp 1.337.000,26.0
+540,2025-12-07,Jakarta,Fashion,3,Rp 84.000,34.0
+541,2025-12-07,bandung,Fashion,1,Rp 227.000,37.0
+542,2025-12-07,Medan,Fashion,1,Rp 398.000,37.0
+545,2025-12-09,jakarta,Fashion,2,Rp 204.000,30.0
+546,2025-12-10,,Fashion,1,Rp 208.000,32.0
+552,2025-12-11,Surabaya,Makanan,2,Rp 77.000,42.0
+553,2025-12-11,Bandung,Elektronik,1,Rp 1.201.000,28.0
+559,2025-12-12,Makassar,Buku,1,Rp 134.000,40.0
+576,2025-12-17,Bandung,Elektronik,1,Rp 758.000,38.0
+581,2025-12-20, Bandung ,Fashion,1,Rp 254.000,
+586,2025-12-22,Bandung,Makanan,1,Rp 65.000,
+599,2025-12-28,JAKARTA,Elektronik,2,Rp 1.201.000,29.0
+71,2025-03-01,Surabaya,Fashion,1,Rp 141.000,35.0
+285,2025-07-11,Surabaya,Fashion,1,Rp 261.000,26.0
+455,2025-11-02,Medan,Fashion,1,Rp 103.000,
